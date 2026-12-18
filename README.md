@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sourabha07-ai/MySql/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/sourabha07-ai/MySql/tree/master/3886-sum-of-sortable-integers) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/sourabha07-ai/MySql/tree/master/4061-minimum-queen-moves-to-reach-target) |
+| [4062-transform-array-using-pair-operations](https://github.com/sourabha07-ai/MySql/tree/master/4062-transform-array-using-pair-operations) |
 ## Two Pointers
 |  |
 | ------- |
@@ -450,4 +451,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/sourabha07-ai/MySql/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [4062-transform-array-using-pair-operations](https://github.com/sourabha07-ai/MySql/tree/master/4062-transform-array-using-pair-operations) |
 <!---LeetCode Topics End-->
