@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/sourabha07-ai/MySql/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/sourabha07-ai/MySql/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3886-sum-of-sortable-integers](https://github.com/sourabha07-ai/MySql/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/sourabha07-ai/MySql/tree/master/3894-traffic-signal-color) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/sourabha07-ai/MySql/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Binary Search
 |  |
@@ -234,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/sourabha07-ai/MySql/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/sourabha07-ai/MySql/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sourabha07-ai/MySql/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/sourabha07-ai/MySql/tree/master/3894-traffic-signal-color) |
 ## Counting Sort
 |  |
 | ------- |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1260-shift-2d-grid](https://github.com/sourabha07-ai/MySql/tree/master/1260-shift-2d-grid) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/sourabha07-ai/MySql/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3498-reverse-degree-of-a-string](https://github.com/sourabha07-ai/MySql/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/sourabha07-ai/MySql/tree/master/3894-traffic-signal-color) |
 ## Segment Tree
 |  |
 | ------- |
